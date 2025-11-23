@@ -1,0 +1,212 @@
+h1 {
+    text-align: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+        Arial, sans-serif;
+    font-size: 40px;
+}
+
+header {
+    background-color: #a33;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 0 0 15px 15px;
+}
+
+header h1 {
+    text-align: center;
+    margin: 0;
+}
+
+nav {
+    text-align: right;
+    margin-top: 10px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 5px 10px;
+    display: inline-block;
+    background-color: #333;
+    border-radius: 10px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-left: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    color: #309af0;
+    text-decoration: underline;
+}
+
+.recherche {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.recherche input {
+    width: 250px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #999;
+    font-size: 15px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url(./combat.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.25);
+    z-index: -1;
+}
+
+body {
+    color: white;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+}
+
+
+.grille-produits {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.produit {
+    background-color: rgba(255, 255, 255, 0.8);
+    color: black;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.avis-container {
+    display: flex;
+
+    gap: 15px;
+    margin: 20px;
+}
+
+.avis {
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    width: 30%;
+    font-size: 14px;
+}
+
+.note-info {
+    background: white;
+    color: black;
+    padding: 10px;
+    border-radius: 8px;
+    width: 250px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.form-simple {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+    color: black;
+}
+
+.form-simple input,
+.form-simple select {
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+.form-simple button {
+    padding: 10px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-simple button:hover {
+    background: #555;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .avis-container {
+        flex-direction: column;
+    }
+
+    .avis {
+        width: 100%;
+    }
+
+    .grille-produits {
+        grid-template-columns: 1fr;
+    }
+
+    .espace-client {
+        width: 90%;
+        margin: 10px auto;
+        padding: 15px;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .grille-produits {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .avis {
+        width: 45%;
+    }
+
+    .espace-client {
+        width: 80%;
+    }
+}
